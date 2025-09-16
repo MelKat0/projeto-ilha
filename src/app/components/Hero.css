@@ -1,0 +1,30 @@
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(45, 49, 132, 0.542), #2f596980), url('/hero.png');
+    background-size: 100% 100%;
+    flex-direction: column;
+    height: 100dvh;
+    background-blend-mode: multiply;
+    
+}
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    width: 80%;
+}
+
+.hero-title{
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.hero-subtitle{
+    font-size: 20px;
+    margin-bottom: 40px;
+}
